@@ -26,9 +26,13 @@ I'm a BSc IT student passionate about web development and technology. I enjoy bu
 
 ## GitHub Status
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=kajolyadav15&show_icons=true&theme=default&hide_border=true](https://github-readme-stats.vercel.app/api?username=kajolyadav15\&show_icons=true\&theme=default\&hide_border=true)" height="165" alt="GitHub Stats" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kajolyadav15&layout=compact&theme=default&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kajolyadav15\&layout=compact\&theme=default\&hide_border=true)" height="165" alt="Most Used Languages" /> \</p>
+## GitHub Status
 
-\<p align="center">   \<img src="[https://streak-stats.demolab.com/?user=kajolyadav15&theme=default&hide_border=true](https://streak-stats.demolab.com/?user=kajolyadav15\&theme=default\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kajolyadav15&show_icons=true&theme=default&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kajolyadav15&layout=compact&theme=default&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com/?user=kajolyadav15&theme=default&hide_border=true)
 
 ## Goals
 
