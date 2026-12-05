@@ -26,13 +26,12 @@ I'm a BSc IT student passionate about web development and technology. I enjoy bu
 
 ## GitHub Status
 
-## GitHub Status
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kajolyadav15&show_icons=true&theme=tokyonight)
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=kajolyadav15&show_icons=true&theme=default&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kajolyadav15&layout=compact&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kajolyadav15&layout=compact&theme=default&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=kajolyadav15&theme=tokyonight)
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=kajolyadav15&theme=default&hide_border=true)
 
 ## Goals
 
