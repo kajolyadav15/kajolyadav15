@@ -1,61 +1,49 @@
 # Hi, I'm Kajol Yadav 👋
 
-### 💻 Aspiring Full Stack Developer | BSc IT Student
+**Aspiring Full Stack Developer | BSc IT Student**
 
-I'm a BSc IT student passionate about web development and technology. I enjoy creating websites, learning new programming languages, and exploring modern web technologies. Currently, I'm strengthening my frontend development skills and working towards becoming a Full Stack Developer.
+I'm a BSc IT student passionate about web development and technology. I enjoy building websites, exploring new technologies, and improving my programming skills. Currently, I'm focusing on frontend development and working towards becoming a Full Stack Developer.
 
-## 👩‍💻 About Me
+## About
 
-- 🎓 Pursuing Bachelor of Science in Information Technology (BSc IT)
-- 🌱 Currently learning Web Development
-- 💻 Skilled in HTML, CSS, and JavaScript
-- 🚀 Exploring frontend and backend development
-- 🎯 My goal is to become a Full Stack Developer
-- 📚 Always learning and improving my coding skills
-- 🤝 Open to collaboration and exciting opportunities
+- 🎓 Pursuing B.Sc. Information Technology (BSc IT)
+- 💻 Learning Web Development
+- 🌱 Working with HTML, CSS, and JavaScript
+- 🚀 Exploring modern frontend and backend technologies
+- 🎯 Aspiring Full Stack Developer
+- 📚 Continuously learning and improving my coding skills
+- 🤝 Open to collaboration and new opportunities
 
-## 🛠️ Tech Stack
+## Tech Stack
 
-### Languages & Web Technologies
+| Area                    | Tools                        |
+| ----------------------- | ---------------------------- |
+| **Languages**           | &#x20;&#x20;                 |
+| **Frontend**            | &#x20;&#x20;                 |
+| **Version Control**     | &#x20;                       |
+| **Code Editor**         |                              |
+| **Currently Exploring** | React.js · Node.js · MongoDB |
 
+## GitHub Status
 
-\
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=kajolyadav15&show_icons=true&theme=default&hide_border=true](https://github-readme-stats.vercel.app/api?username=kajolyadav15\&show_icons=true\&theme=default\&hide_border=true)" height="165" alt="GitHub Stats" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kajolyadav15&layout=compact&theme=default&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kajolyadav15\&layout=compact\&theme=default\&hide_border=true)" height="165" alt="Most Used Languages" /> \</p>
 
+\<p align="center">   \<img src="[https://streak-stats.demolab.com/?user=kajolyadav15&theme=default&hide_border=true](https://streak-stats.demolab.com/?user=kajolyadav15\&theme=default\&hide_border=true)" alt="GitHub Contribution Streak" /> \</p>
 
-### Tools & Platforms
-
-
-\
-
-
-## 📊 GitHub Statistics
-
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=kajolyadav15&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=kajolyadav15\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=kajolyadav15&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=kajolyadav15\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
-\</p>
-
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=kajolyadav15&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=kajolyadav15\&theme=tokyonight\&hide_border=true)" />
-\</p>
-
-## 🎯 My Goals
+## Goals
 
 - Build responsive and interactive websites
-- Master HTML, CSS, and JavaScript
+- Improve my HTML, CSS, and JavaScript skills
 - Learn React.js and Node.js
-- Explore backend development and databases
-- Build real-world Full Stack projects
+- Develop real-world Full Stack applications
+- Explore databases and backend development
 - Contribute to open-source projects
 
-## 🌐 Connect With Me
+## Connect
 
-\<p align="left">   \<a href="[https://www.linkedin.com/in/kajol-yadav-5b806533b/](https://www.linkedin.com/in/kajol-yadav-5b806533b/)">     \<img src="[https://img.shields.io/badge/LinkedIn-Kajol_Yadav-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Kajol_Yadav-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a>   \<a href="[https://github.com/kajolyadav15](https://github.com/kajolyadav15)">     \<img src="[https://img.shields.io/badge/GitHub-Kajol_Yadav-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Kajol_Yadav-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a> \</p>
+\
 
-## ✨ My Developer Quote
-
-"Every expert was once a beginner. Keep learning, keep building, and never stop growing!" 🚀
 
 ---
 
-⭐ Thanks for visiting my GitHub profile!
+⭐ *Keep Learning, Keep Building, Keep Growing!* 🚀
